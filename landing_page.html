@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Global Dental Health — Compañía de innovación, gestión y servicios en salud que integra consultoría estratégica, ejecución operativa y tecnologías avanzadas para resolver desafíos críticos del ecosistema sanitario público y privado.">
+    <meta name="keywords" content="salud, innovación sanitaria, consultoría estratégica, PMO salud, analítica avanzada, IA en salud, gestión hospitalaria, salud pública, telemedicina, interoperabilidad">
+    <title>Global Dental Health - Innovación, Gestión y Servicios en Salud</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  </head>
+<body class="antialiased">
+    
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border shadow-sm">
+        <nav class="container-custom">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="landing_page.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#1B365D"/>
+                            <path d="M20 10C14.477 10 10 14.477 10 20C10 25.523 14.477 30 20 30C25.523 30 30 25.523 30 20C30 14.477 25.523 10 20 10ZM20 12C24.418 12 28 15.582 28 20C28 24.418 24.418 28 20 28C15.582 28 12 24.418 12 20C12 15.582 15.582 12 20 12Z" fill="#00A651"/>
+                            <circle cx="20" cy="20" r="4" fill="white"/>
+                            <path d="M20 16L22 18L20 20L18 18L20 16Z" fill="#00A651"/>
+                        </svg>
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold text-primary">Global Dental Health</span>
+                            <span class="text-xs text-text-secondary">Innovación · Gestión · Salud</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#lineas" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Líneas de Negocio</a>
+                    <a href="#propuesta" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Propuesta de Valor</a>
+                    <a href="#clientes" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Clientes</a>
+                    <a href="#equipo" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Equipo</a>
+                    <a href="#preguntas" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">FAQ</a>
+                    <button onclick="scrollToConsultation()" class="btn-primary btn-sm">
+                        Agendar Consulta
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg hover:bg-surface transition-colors">
+                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-6">
+                <div class="flex flex-col space-y-4">
+                    <a href="#lineas" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Líneas de Negocio</a>
+                    <a href="#propuesta" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Propuesta de Valor</a>
+                    <a href="#clientes" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Clientes</a>
+                    <a href="#equipo" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Equipo</a>
+                    <a href="#preguntas" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">FAQ</a>
+                    <button onclick="scrollToConsultation()" class="btn-primary w-full">
+                        Agendar Consulta
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-50 via-white to-accent-50"></div>
+            <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%231B365D\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        </div>
+        
+        <div class="container-custom relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="animate-fade-in">
+                    <div class="inline-flex items-center px-4 py-2 bg-accent-100 rounded-full mb-6">
+                        <svg class="w-5 h-5 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-semibold text-accent-800">Partner Integral en Salud · Estrategia · Operación · Tecnología</span>
+                    </div>
+                    
+                    <h1 class="text-balance mb-6">Transformamos la Salud con Soluciones Integradas, Medibles y Escalables</h1>
+                    
+                    <p class="text-xl text-text-secondary mb-8 leading-relaxed">
+                        Integramos <span class="font-bold text-primary">consultoría estratégica</span>, ejecución operativa y <span class="font-bold text-accent">tecnologías avanzadas</span> para resolver desafíos críticos del ecosistema sanitario público y privado — combinando rigor técnico con un enfoque humano.
+                    </p>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                        <button onclick="scrollToConsultation()" class="btn-primary btn-lg group">
+                            Agendar Consulta Estratégica
+                            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </button>
+                        <button onclick="downloadROIReport()" class="btn-secondary btn-lg group">
+                            Descargar Informe de Impacto
+                            <svg class="w-5 h-5 ml-2 group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <!-- Trust Metrics -->
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="animate-counter">
+                            <div class="metric-value text-3xl" data-target="120">0</div>
+                            <div class="metric-label mt-1">Proyectos Ejecutados</div>
+                        </div>
+                        <div class="animate-counter">
+                            <div class="metric-value text-3xl metric-success" data-target="4">0</div>
+                            <div class="metric-label mt-1">Líneas de Negocio Integradas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Dashboard Preview -->
+                <div class="relative animate-slide-up">
+                    <div class="relative z-10">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_173fc3329-1773999749442.png" 
+                             alt="Panel de control ejecutivo de Global Dental Health mostrando métricas de gestión sanitaria, analítica avanzada e indicadores de impacto poblacional"
+                             class="rounded-2xl shadow-2xl border border-border"
+                             loading="eager"
+                             onerror="this.src='https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    </div>
+                    <!-- Floating Metric Cards -->
+                    <div class="absolute -left-4 top-1/4 bg-white rounded-lg shadow-xl p-4 border border-border animate-pulse-slow hidden md:block">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-accent">↑ OKR</div>
+                                <div class="text-xs text-text-secondary">KPI Clínicos y Operacionales</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -right-4 bottom-1/4 bg-white rounded-lg shadow-xl p-4 border border-border animate-pulse-slow hidden md:block">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-primary">IA + Datos</div>
+                                <div class="text-xs text-text-secondary">Decisiones Ágiles</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar - Client Segments -->
+    <section class="py-12 bg-surface border-y border-border">
+        <div class="container-custom">
+            <p class="text-center text-sm font-medium text-text-secondary mb-8 uppercase tracking-wide">
+                Trabajamos con Organizaciones del Ecosistema Sanitario Público y Privado
+            </p>
+            <div class="logo-grid">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_160aaaa77-1773999745493.png" 
+                     alt="Redes hospitalarias y servicios de salud públicos"
+                     class="logo-item h-12 w-auto object-contain"
+                     loading="lazy"
+                     onerror="this.src='https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                <img src="https://images.unsplash.com/photo-1716114530030-31eedb66e779" 
+                     alt="Clínicas privadas y aseguradoras"
+                     class="logo-item h-12 w-auto object-contain"
+                     loading="lazy"
+                     onerror="this.src='https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1526be934-1773999748816.png" 
+                     alt="Organismos de salud pública y fundaciones"
+                     class="logo-item h-12 w-auto object-contain"
+                     loading="lazy"
+                     onerror="this.src='https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_17a66ddf4-1767922021959.png" 
+                     alt="Startups healthtech y empresas del sector salud"
+                     class="logo-item h-12 w-auto object-contain"
+                     loading="lazy"
+                     onerror="this.src='https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section id="quienes" class="section">
+        <div class="container-custom">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center px-4 py-2 bg-accent-100 rounded-full mb-6">
+                        <svg class="w-5 h-5 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M13 7H7v6h6V7z"/>
+                            <path fill-rule="evenodd" d="M7 2a1 1 0 012 0v1h2V2a1 1 0 112 0v1h2a2 2 0 012 2v2h1a1 1 0 110 2h-1v2h1a1 1 0 110 2h-1v2a2 2 0 01-2 2h-2v1a1 1 0 11-2 0v-1H9v1a1 1 0 11-2 0v-1H5a2 2 0 01-2-2v-2H2a1 1 0 110-2h1V9H2a1 1 0 010-2h1V5a2 2 0 012-2h2V2zM5 5h10v10H5V5z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-semibold text-accent-800">Quiénes Somos</span>
+                    </div>
+                    
+                    <h2 class="mb-6">Un Partner Integral en Salud</h2>
+                    
+                    <p class="text-lg text-text-secondary mb-6">
+                        Somos una compañía de <strong class="text-text-primary">innovación, gestión y servicios en salud</strong>. Unimos experiencia clínica, gestión sanitaria, economía de la salud y ciencia de datos/IA para llevar a las organizaciones desde la estrategia hasta la operación diaria.
+                    </p>
+
+                    <p class="text-lg text-text-secondary mb-8">
+                        Nuestro liderazgo ejecutivo —con sólida trayectoria en redes asistenciales, administración pública y analítica aplicada— garantiza <strong class="text-text-primary">excelencia técnica, cumplimiento normativo e impacto sostenible</strong>.
+                    </p>
+                    
+                    <!-- Core Capabilities -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-accent-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-text-primary mb-1">Experiencia Clínica y Gestión Sanitaria</h5>
+                                <p class="text-text-secondary">Conocimiento profundo de redes asistenciales, APS y administración hospitalaria</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-text-primary mb-1">Economía de la Salud y Ciencia de Datos</h5>
+                                <p class="text-text-secondary">Modelos de financiamiento, evaluación costo-efectividad e IA aplicada a decisiones sanitarias</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-info/10 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-info" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-text-primary mb-1">De la Estrategia a la Operación Diaria</h5>
+                                <p class="text-text-secondary">Integración extremo a extremo: diseño, ejecución, tablero del directorio y transferencia de capacidades</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button onclick="scrollToConsultation()" class="btn-accent btn-lg group">
+                        Conocer Nuestra Propuesta
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Mission / Vision / Values Panel -->
+                <div class="relative">
+                    <div class="card p-0 overflow-hidden">
+                        <div class="bg-gradient-primary p-4 flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-error rounded-full"></div>
+                                <div class="w-3 h-3 bg-warning rounded-full"></div>
+                                <div class="w-3 h-3 bg-accent rounded-full"></div>
+                            </div>
+                            <span class="text-sm font-medium text-white">Misión · Visión · Valores</span>
+                        </div>
+                        
+                        <div class="p-6 bg-surface space-y-6">
+                            <div class="bg-white p-5 rounded-lg border border-border">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-8 h-8 bg-accent-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                                    </div>
+                                    <span class="font-bold text-text-primary">Misión</span>
+                                </div>
+                                <p class="text-sm text-text-secondary">Transformar la salud mediante soluciones integradas que mejoren resultados clínicos, eficiencia operativa y experiencia de pacientes y equipos, combinando ciencia, gestión y tecnología.</p>
+                            </div>
+
+                            <div class="bg-white p-5 rounded-lg border border-border">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-8 h-8 bg-primary-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/><path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/></svg>
+                                    </div>
+                                    <span class="font-bold text-text-primary">Visión</span>
+                                </div>
+                                <p class="text-sm text-text-secondary">Ser referente global en ejecución sanitaria basada en datos, cerrando brechas de acceso y calidad con innovación útil y modelos sostenibles.</p>
+                            </div>
+
+                            <div class="bg-white p-5 rounded-lg border border-border">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-8 h-8 bg-info/10 rounded-lg flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-info" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <span class="font-bold text-text-primary">Valores</span>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="badge badge-primary">Excelencia y Evidencia</span>
+                                    <span class="badge badge-success">Ética y Seguridad</span>
+                                    <span class="badge badge-primary">Colaboración Intersectorial</span>
+                                    <span class="badge badge-success">Innovación Útil</span>
+                                    <span class="badge badge-primary">Medición de Impacto</span>
+                                    <span class="badge badge-success">Enfoque Humano</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Lines Section -->
+    <section id="lineas" class="section section-surface">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-6">Nuestras Cuatro Líneas de Negocio</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Soluciones integradas que cubren todo el ciclo de valor del ecosistema sanitario — desde la estrategia hasta la operación y el tablero del directorio
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Line 1: PMO Salud -->
+                <div class="card hover-lift cursor-pointer" onclick="expandBenefit(1)">
+                    <div class="flex items-start space-x-4 mb-5">
+                        <div class="w-16 h-16 bg-gradient-accent rounded-xl flex items-center justify-center flex-shrink-0">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+                                <path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-accent uppercase tracking-wide">Línea 1</span>
+                            <h3 class="text-xl font-semibold text-text-primary mt-1">Gestión y Asesoría de Proyectos de Salud (PMO Salud)</h3>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-text-secondary text-sm mb-4">
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold mt-0.5">·</span><span>Diseño y evaluación de proyectos hospitalarios y de Atención Primaria</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold mt-0.5">·</span><span>Acreditación/reacreditación, rediseño de procesos y mejora continua</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold mt-0.5">·</span><span>Planificación de capacidad, gestión de listas de espera y optimización de la jornada clínica</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold mt-0.5">·</span><span>Abastecimiento y compras sanitarias; control de gestión y KPI</span></li>
+                    </ul>
+                    <div class="flex items-center text-accent font-semibold group">
+                        <span>Consultar sobre PMO Salud</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Line 2: Salud Pública -->
+                <div class="card hover-lift cursor-pointer" onclick="expandBenefit(2)">
+                    <div class="flex items-start space-x-4 mb-5">
+                        <div class="w-16 h-16 bg-gradient-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-primary uppercase tracking-wide">Línea 2</span>
+                            <h3 class="text-xl font-semibold text-text-primary mt-1">Gestión de Salud Pública y Políticas Sanitarias</h3>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-text-secondary text-sm mb-4">
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold mt-0.5">·</span><span>Análisis poblacional y medición de impacto (outcomes, PROMs/PREMs)</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold mt-0.5">·</span><span>Modelos de financiamiento y productividad; evaluación costo-efectividad</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold mt-0.5">·</span><span>Programas de prevención y continuidad de cuidado a nivel comunitario</span></li>
+                    </ul>
+                    <div class="flex items-center text-primary font-semibold group">
+                        <span>Explorar Políticas Sanitarias</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Line 3: Innovación y Tecnología -->
+                <div class="card hover-lift cursor-pointer" onclick="expandBenefit(3)">
+                    <div class="flex items-start space-x-4 mb-5">
+                        <div class="w-16 h-16 bg-gradient-to-br from-info to-primary-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-info uppercase tracking-wide">Línea 3</span>
+                            <h3 class="text-xl font-semibold text-text-primary mt-1">Innovación y Nuevas Tecnologías en Salud</h3>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-text-secondary text-sm mb-4">
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold mt-0.5">·</span><span>Analítica avanzada e IA: RAG clínico, NLP para codificación, predicción de demanda</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold mt-0.5">·</span><span>Interoperabilidad, arquitectura de datos y tableros ejecutivos</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold mt-0.5">·</span><span>Telemedicina, IoMT y automatización de procesos clínico-administrativos</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold mt-0.5">·</span><span>Desarrollo de productos y dispositivos con ergonomía e ingeniería de materiales</span></li>
+                    </ul>
+                    <div class="flex items-center text-info font-semibold group">
+                        <span>Ver Soluciones Tecnológicas</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Line 4: Servicios Clínicos y Formación -->
+                <div class="card hover-lift cursor-pointer" onclick="expandBenefit(4)">
+                    <div class="flex items-start space-x-4 mb-5">
+                        <div class="w-16 h-16 bg-gradient-to-br from-warning to-accent rounded-xl flex items-center justify-center flex-shrink-0">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-warning uppercase tracking-wide">Línea 4</span>
+                            <h3 class="text-xl font-semibold text-text-primary mt-1">Servicios Clínicos Especializados y Formación</h3>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-text-secondary text-sm mb-4">
+                        <li class="flex items-start space-x-2"><span class="text-warning font-bold mt-0.5">·</span><span>Protocolos basados en evidencia, seguridad del paciente y control de infecciones</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-warning font-bold mt-0.5">·</span><span>Capacitación ejecutiva y clínica en gestión, calidad y uso de datos</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-warning font-bold mt-0.5">·</span><span>Programas de formación ejecutiva en gestión basada en datos e innovación en salud</span></li>
+                    </ul>
+                    <div class="flex items-center text-warning font-semibold group">
+                        <span>Conocer Programas de Formación</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section id="propuesta" class="section">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-6">Nuestra Propuesta de Valor</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Cinco pilares que definen cómo entregamos impacto real y sostenible en cada organización de salud
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Pillar 1 -->
+                <div class="card hover-lift">
+                    <div class="w-16 h-16 bg-gradient-accent rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Integración Extremo a Extremo</h3>
+                    <p class="text-text-secondary">
+                        De la estrategia a la operación y al tablero del directorio. Acompañamos cada fase sin dejar brechas de implementación.
+                    </p>
+                </div>
+                
+                <!-- Pillar 2 -->
+                <div class="card hover-lift">
+                    <div class="w-16 h-16 bg-gradient-primary rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Rigor Medible</h3>
+                    <p class="text-text-secondary">
+                        OKR/KPI clínicos y operacionales con foco en resultados y costos. Cada intervención se ancla en métricas verificables.
+                    </p>
+                </div>
+                
+                <!-- Pillar 3 -->
+                <div class="card hover-lift">
+                    <div class="w-16 h-16 bg-gradient-to-br from-info to-primary-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Tecnología Aplicada</h3>
+                    <p class="text-text-secondary">
+                        IA y datos para decisiones ágiles y diseño de servicios. Analítica avanzada, interoperabilidad y automatización al servicio de la clínica.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Pillar 4 -->
+                <div class="card hover-lift">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-14 h-14 bg-accent-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <svg class="w-7 h-7 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h4a1 1 0 010 2H6.414l2.293 2.293a1 1 0 01-1.414 1.414L5 6.414V8a1 1 0 01-2 0V4zm9 1a1 1 0 010-2h4a1 1 0 011 1v4a1 1 0 01-2 0V6.414l-2.293 2.293a1 1 0 11-1.414-1.414L13.586 5H12zm-9 7a1 1 0 012 0v1.586l2.293-2.293a1 1 0 111.414 1.414L6.414 15H8a1 1 0 010 2H4a1 1 0 01-1-1v-4zm13-1a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 010-2h1.586l-2.293-2.293a1 1 0 111.414-1.414L15 13.586V12a1 1 0 011-1z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-text-primary mb-2">Escalabilidad</h3>
+                            <p class="text-text-secondary">Soluciones replicables en redes públicas y privadas. Diseñamos para que cada modelo pueda crecer y transferirse sin perder calidad ni impacto.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pillar 5 -->
+                <div class="card hover-lift">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-14 h-14 bg-primary-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <svg class="w-7 h-7 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-text-primary mb-2">Confiabilidad</h3>
+                            <p class="text-text-secondary">Operación bajo marcos regulatorios y estándares internacionales. Cumplimiento normativo, seguridad del paciente y trazabilidad de decisiones en cada proyecto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Models & Impact Section -->
+    <section class="section section-surface">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <h2 class="mb-6">Modelos de Entrega e Impacto</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Flexibilidad para adaptarnos a cada organización, con transferencia real de capacidades y resultados medibles
+                </p>
+            </div>
+            
+            <div class="card max-w-5xl mx-auto">
+                <!-- Delivery Models -->
+                <div class="grid md:grid-cols-3 gap-6 mb-10 pb-10 border-b border-border">
+                    <div class="text-center p-4">
+                        <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-text-primary mb-2">Consultoría Estratégica y Co-ejecución</h4>
+                        <p class="text-sm text-text-secondary">PMO compartida, cambios "en piso" con equipos mixtos cliente-GDH</p>
+                    </div>
+                    
+                    <div class="text-center p-4">
+                        <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-text-primary mb-2">Soluciones como Servicio</h4>
+                        <p class="text-sm text-text-secondary">SaaS / Data-as-a-Service con tableros ejecutivos e IA aplicada</p>
+                    </div>
+                    
+                    <div class="text-center p-4">
+                        <div class="w-16 h-16 bg-info/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-info" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-semibold text-text-primary mb-2">Pilotos y Escalamiento por Fases</h4>
+                        <p class="text-sm text-text-secondary">Transferencia de capacidades y capacitación para sostenibilidad a largo plazo</p>
+                    </div>
+                </div>
+                
+                <!-- Impact Metrics -->
+                <div>
+                    <h3 class="text-xl font-semibold text-text-primary text-center mb-8">Impacto y Sostenibilidad que Medimos</h3>
+                    <div class="grid md:grid-cols-4 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">↓ Espera</div>
+                            <div class="text-sm text-text-secondary">Reducción de tiempos de espera y listas de espera</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">↑ Eficiencia</div>
+                            <div class="text-sm text-text-secondary">Optimización de recursos y eficiencia operativa</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-info mb-2">↑ Adherencia</div>
+                            <div class="text-sm text-text-secondary">Adherencia a guías clínicas y protocolos basados en evidencia</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">↑ Satisfacción</div>
+                            <div class="text-sm text-text-secondary">Satisfacción usuaria y experiencia de pacientes y equipos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitive Differentiators Section -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-6">Diferenciadores Competitivos</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Lo que nos distingue en el ecosistema de consultoría e innovación en salud
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card border-l-4 border-accent">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-text-primary mb-2">Doble Tracción Gestión-Tecnología</h4>
+                            <p class="text-text-secondary text-sm">Gobernanza clínica + data/IA. No somos solo consultores ni solo tecnólogos — integramos ambas dimensiones con igual profundidad.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-l-4 border-primary">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-text-primary mb-2">Diseño Centrado en la Operación</h4>
+                            <p class="text-text-secondary text-sm">Blueprinting de procesos y entrega de "última milla". Nuestras soluciones funcionan en el piso clínico, no solo en presentaciones.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-l-4 border-info">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-info/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-info" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h4a1 1 0 010 2H6.414l2.293 2.293a1 1 0 01-1.414 1.414L5 6.414V8a1 1 0 01-2 0V4zm9 1a1 1 0 010-2h4a1 1 0 011 1v4a1 1 0 01-2 0V6.414l-2.293 2.293a1 1 0 11-1.414-1.414L13.586 5H12zm-9 7a1 1 0 012 0v1.586l2.293-2.293a1 1 0 111.414 1.414L6.414 15H8a1 1 0 010 2H4a1 1 0 01-1-1v-4zm13-1a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 010-2h1.586l-2.293-2.293a1 1 0 111.414-1.414L15 13.586V12a1 1 0 011-1z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-text-primary mb-2">Capacidad de Fabricación y Desarrollo Propio</h4>
+                            <p class="text-text-secondary text-sm">Desde dispositivos odontológicos de alto desempeño hasta software analítico — capacidad de I+D interna para soluciones propietarias.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-l-4 border-warning">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-warning/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-text-primary mb-2">PMO con Enfoque en Valor</h4>
+                            <p class="text-text-secondary text-sm">Proyectos anclados en outcomes y sostenibilidad financiera. Cada entregable se vincula a resultados clínicos y económicos verificables.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Segments Section -->
+    <section id="clientes" class="section section-surface">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-6">Clientes y Segmentos</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Trabajamos con organizaciones de todo el ecosistema sanitario — público, privado y tercer sector
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Public Sector -->
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-4">Sector Público</h3>
+                    <ul class="text-text-secondary text-sm space-y-2 text-left">
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold">·</span><span>Servicios y redes de salud</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold">·</span><span>Hospitales públicos</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold">·</span><span>Atención Primaria (APS)</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-primary font-bold">·</span><span>Aseguradores estatales</span></li>
+                    </ul>
+                </div>
+                
+                <!-- Private Sector -->
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clip-rule="evenodd"/>
+                            <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-4">Sector Privado</h3>
+                    <ul class="text-text-secondary text-sm space-y-2 text-left">
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold">·</span><span>Clínicas y prestadores privados</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold">·</span><span>Aseguradoras de salud</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold">·</span><span>Empresas del sector salud</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-accent font-bold">·</span><span>Startups healthtech</span></li>
+                    </ul>
+                </div>
+                
+                <!-- Organizations & Foundations -->
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-info/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-info" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-4">Organismos y Fundaciones</h3>
+                    <ul class="text-text-secondary text-sm space-y-2 text-left">
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold">·</span><span>Iniciativas de salud poblacional</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold">·</span><span>Programas de prevención comunitaria</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold">·</span><span>Organismos internacionales de salud</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-info font-bold">·</span><span>Fundaciones de investigación sanitaria</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators & Compliance -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <h2 class="mb-6">Cumplimiento y Calidad</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Operamos conforme a normativa sanitaria local, estándares internacionales de seguridad del paciente y protección de datos
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-text-primary mb-2">Normativa Sanitaria Local</h4>
+                    <p class="text-sm text-text-secondary">Cumplimiento con regulaciones nacionales e internacionales de salud</p>
+                </div>
+                
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-text-primary mb-2">Seguridad del Paciente</h4>
+                    <p class="text-sm text-text-secondary">Estándares internacionales de seguridad clínica y control de infecciones</p>
+                </div>
+                
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-info/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-info" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-text-primary mb-2">Protección de Datos</h4>
+                    <p class="text-sm text-text-secondary">GDPR y normativas de privacidad aplicables en cada jurisdicción</p>
+                </div>
+                
+                <div class="card text-center hover-lift">
+                    <div class="w-20 h-20 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+                            <path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-text-primary mb-2">Mejora Continua</h4>
+                    <p class="text-sm text-text-secondary">Ciclos PDSA, auditorías internas y trazabilidad de decisiones</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Team Section -->
+    <section id="equipo" class="section section-surface">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-6">Liderazgo Ejecutivo</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Sólida trayectoria en redes asistenciales, administración pública y analítica aplicada — garantizando excelencia técnica e impacto sostenible
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="card text-center hover-lift cursor-pointer" onclick="showTeamModal(1)">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a1e034db-1763299770278.png" 
+                         alt="Directora de Estrategia Sanitaria y Gestión de Redes Asistenciales"
+                         class="w-32 h-32 rounded-full object-cover mx-auto mb-6 border-4 border-primary-100"
+                         loading="lazy"
+                         onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400'; this.onerror=null;">
+                    <h4 class="text-xl font-semibold text-text-primary mb-2">Dra. Elena Martínez</h4>
+                    <p class="text-sm text-accent font-medium mb-3">Directora de Estrategia Sanitaria</p>
+                    <p class="text-sm text-text-secondary mb-4">
+                        20+ años en gestión de redes asistenciales, administración pública y políticas sanitarias
+                    </p>
+                    <div class="flex justify-center space-x-2">
+                        <span class="badge badge-primary">PhD Salud Pública</span>
+                        <span class="badge badge-success">MBA</span>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="card text-center hover-lift cursor-pointer" onclick="showTeamModal(2)">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_103d81fa2-1772890191411.png" 
+                         alt="Director de Innovación Tecnológica e IA aplicada a la salud"
+                         class="w-32 h-32 rounded-full object-cover mx-auto mb-6 border-4 border-accent-100"
+                         loading="lazy"
+                         onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=400'; this.onerror=null;">
+                    <h4 class="text-xl font-semibold text-text-primary mb-2">Dr. Miguel Sánchez</h4>
+                    <p class="text-sm text-accent font-medium mb-3">Director de Innovación y Tecnología</p>
+                    <p class="text-sm text-text-secondary mb-4">
+                        Especialista en analítica avanzada, IA clínica e interoperabilidad de sistemas de salud
+                    </p>
+                    <div class="flex justify-center space-x-2">
+                        <span class="badge badge-primary">PhD Ciencia de Datos</span>
+                        <span class="badge badge-success">IA Aplicada</span>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="card text-center hover-lift cursor-pointer" onclick="showTeamModal(3)">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a1e034db-1763299770278.png" 
+                         alt="Directora de Economía de la Salud y Evaluación de Impacto"
+                         class="w-32 h-32 rounded-full object-cover mx-auto mb-6 border-4 border-info/20"
+                         loading="lazy"
+                         onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400'; this.onerror=null;">
+                    <h4 class="text-xl font-semibold text-text-primary mb-2">Dra. Carmen López</h4>
+                    <p class="text-sm text-accent font-medium mb-3">Directora de Economía de la Salud</p>
+                    <p class="text-sm text-text-secondary mb-4">
+                        Experta en modelos de financiamiento, evaluación costo-efectividad y medición de outcomes
+                    </p>
+                    <div class="flex justify-center space-x-2">
+                        <span class="badge badge-primary">PhD Economía Salud</span>
+                        <span class="badge badge-success">MPH</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Roadmap Section -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <h2 class="mb-6">Hoja de Ruta e Iniciativas Estratégicas</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Las próximas iniciativas que ampliarán nuestra capacidad de impacto en el ecosistema sanitario
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="card text-center hover-lift">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                        </svg>
+                    </div>
+                    <h5 class="font-semibold text-text-primary mb-2">Suite Analítica Ampliada</h5>
+                    <p class="text-sm text-text-secondary">Predicción de demanda, priorización clínica y asignación inteligente de recursos</p>
+                </div>
+                
+                <div class="card text-center hover-lift">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h5 class="font-semibold text-text-primary mb-2">Tele-servicios e IoMT</h5>
+                    <p class="text-sm text-text-secondary">Escalamiento de telemedicina e Internet of Medical Things en redes mixtas</p>
+                </div>
+                
+                <div class="card text-center hover-lift">
+                    <div class="w-16 h-16 bg-info/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-info" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h5 class="font-semibold text-text-primary mb-2">Nuevos Dispositivos</h5>
+                    <p class="text-sm text-text-secondary">Pilotos de dispositivos con ergonomía e ingeniería avanzada de materiales</p>
+                </div>
+                
+                <div class="card text-center hover-lift">
+                    <div class="w-16 h-16 bg-warning/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                    </div>
+                    <h5 class="font-semibold text-text-primary mb-2">Formación Ejecutiva</h5>
+                    <p class="text-sm text-text-secondary">Programas en gestión basada en datos e innovación en salud</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="preguntas" class="section section-surface">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-6">Preguntas Frecuentes</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Respuestas a preguntas comunes sobre nuestra metodología, modelos de entrega y alcance de servicios
+                </p>
+            </div>
+            
+            <!-- Search Bar -->
+            <div class="max-w-2xl mx-auto mb-12">
+                <div class="relative">
+                    <input type="text" 
+                           id="faq-search" 
+                           class="input pl-12" 
+                           placeholder="Buscar preguntas frecuentes..."
+                           oninput="searchFAQ()">
+                    <svg class="w-5 h-5 text-text-secondary absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <!-- FAQ Accordion -->
+            <div class="max-w-4xl mx-auto space-y-4">
+                <div class="card">
+                    <button onclick="toggleFAQ(1)" class="w-full flex items-center justify-between text-left">
+                        <h4 class="text-lg font-semibold text-text-primary">¿Qué diferencia a Global Dental Health de otras consultoras de salud?</h4>
+                        <svg class="w-6 h-6 text-primary transform transition-transform" id="faq-icon-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-1" class="hidden mt-4 text-text-secondary">
+                        <p class="mb-4">
+                            Nuestra doble tracción gestión-tecnología nos distingue: combinamos gobernanza clínica con data/IA de forma integrada. No somos solo consultores estratégicos ni solo proveedores tecnológicos — ejecutamos cambios "en piso" con equipos mixtos, entregamos soluciones propietarias (desde software analítico hasta dispositivos) y medimos cada intervención con OKR/KPI clínicos y operacionales.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <button onclick="toggleFAQ(2)" class="w-full flex items-center justify-between text-left">
+                        <h4 class="text-lg font-semibold text-text-primary">¿Trabajan tanto con el sector público como con el privado?</h4>
+                        <svg class="w-6 h-6 text-primary transform transition-transform" id="faq-icon-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-2" class="hidden mt-4 text-text-secondary">
+                        <p class="mb-4">
+                            Sí. Trabajamos con servicios y redes de salud públicas, hospitales, APS y aseguradores estatales, así como con clínicas privadas, aseguradoras, prestadores, empresas del sector y startups healthtech. También colaboramos con organismos internacionales y fundaciones en iniciativas de salud poblacional y prevención.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="badge badge-primary">Sector Público</span>
+                            <span class="badge badge-primary">Sector Privado</span>
+                            <span class="badge badge-primary">Organismos y Fundaciones</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <button onclick="toggleFAQ(3)" class="w-full flex items-center justify-between text-left">
+                        <h4 class="text-lg font-semibold text-text-primary">¿Cuáles son sus modelos de entrega?</h4>
+                        <svg class="w-6 h-6 text-primary transform transition-transform" id="faq-icon-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-3" class="hidden mt-4 text-text-secondary">
+                        <p class="mb-4">
+                            Ofrecemos tres modelos principales: (1) Consultoría estratégica y co-ejecución con PMO compartida y cambios "en piso"; (2) Soluciones como servicio (SaaS/Data-as-a-Service) con tableros ejecutivos e IA aplicada; y (3) Pilotos y escalamiento por fases con transferencia de capacidades y capacitación para sostenibilidad a largo plazo.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <button onclick="toggleFAQ(4)" class="w-full flex items-center justify-between text-left">
+                        <h4 class="text-lg font-semibold text-text-primary">¿Cómo miden el impacto de sus intervenciones?</h4>
+                        <svg class="w-6 h-6 text-primary transform transition-transform" id="faq-icon-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-4" class="hidden mt-4 text-text-secondary">
+                        <p class="mb-4">
+                            Medimos reducción de tiempos de espera, eficiencia de recursos, adherencia a guías clínicas y satisfacción usuaria (PROMs/PREMs). Cada proyecto se ancla en OKR/KPI clínicos y operacionales con foco en resultados y costos, con trazabilidad de decisiones y auditorías internas bajo ciclos PDSA de mejora continua.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <button onclick="toggleFAQ(5)" class="w-full flex items-center justify-between text-left">
+                        <h4 class="text-lg font-semibold text-text-primary">¿Qué tecnologías de IA utilizan en sus soluciones?</h4>
+                        <svg class="w-6 h-6 text-primary transform transition-transform" id="faq-icon-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-5" class="hidden mt-4 text-text-secondary">
+                        <p class="mb-4">
+                            Implementamos analítica avanzada e IA incluyendo RAG clínico (Retrieval-Augmented Generation), NLP para codificación diagnóstica, predicción de demanda y priorización clínica. También desarrollamos arquitecturas de datos con interoperabilidad, tableros ejecutivos en tiempo real y automatización de procesos clínico-administrativos mediante IoMT y telemedicina.
+                        </p>
+                        <button onclick="scrollToConsultation()" class="text-accent hover:text-accent-700 font-medium">
+                            Consultar sobre soluciones de IA →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Risk-Free Consultation Offer -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="card max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center px-4 py-2 bg-accent-100 rounded-full mb-6">
+                    <svg class="w-5 h-5 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <span class="text-sm font-semibold text-accent-800">Sin Compromiso</span>
+                </div>
+                
+                <h2 class="mb-6">Consulta Estratégica Gratuita</h2>
+                <p class="text-xl text-text-secondary mb-8 max-w-2xl mx-auto">
+                    Obtenga un diagnóstico personalizado de su organización de salud y explore cómo podemos generar impacto medible y sostenible
+                </p>
+                
+                <!-- Guarantee Features -->
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h5 class="font-semibold text-text-primary mb-2">Sin Obligación</h5>
+                        <p class="text-sm text-text-secondary">Consulta completamente gratuita sin compromiso de contratación</p>
+                    </div>
+                    
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+                                <path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h5 class="font-semibold text-text-primary mb-2">Diagnóstico Personalizado</h5>
+                        <p class="text-sm text-text-secondary">Evaluación de su organización con foco en oportunidades de mejora e impacto</p>
+                    </div>
+                    
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-info/10 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-info" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h5 class="font-semibold text-text-primary mb-2">Acceso Directo al Equipo</h5>
+                        <p class="text-sm text-text-secondary">Reunión con liderazgo ejecutivo especializado en su área de interés</p>
+                    </div>
+                </div>
+                
+                <button onclick="scrollToConsultation()" class="btn-accent btn-lg">
+                    Agendar Mi Consulta Gratuita
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                </button>
+                
+                <p class="text-sm text-text-secondary mt-6">
+                    <svg class="w-4 h-4 inline text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                    </svg>
+                    Sus datos están protegidos con cifrado de nivel empresarial y tratados conforme a GDPR
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="consulta" class="section relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-primary"></div>
+        <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23FFFFFF\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        
+        <div class="container-custom relative z-10">
+            <div class="max-w-4xl mx-auto text-center text-white">
+                <h2 class="mb-6">Inicie la Transformación de Su Organización de Salud</h2>
+                <p class="text-xl mb-12 opacity-90">
+                    Únase a las organizaciones que han elegido a Global Dental Health como su partner integral en innovación, gestión y servicios en salud
+                </p>
+                
+                <!-- Consultation Booking Form -->
+                <div class="bg-white rounded-2xl p-8 md:p-12 text-left shadow-2xl">
+                    <h3 class="text-2xl font-semibold text-text-primary mb-6 text-center">Agende Su Consulta Estratégica</h3>
+                    
+                    <form id="consultation-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="label">Nombre Completo *</label>
+                                <input type="text" required class="input" placeholder="Dr. Juan Pérez">
+                            </div>
+                            <div>
+                                <label class="label">Cargo *</label>
+                                <input type="text" required class="input" placeholder="Director de Operaciones de Salud">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="label">Email Corporativo *</label>
+                                <input type="email" required class="input" placeholder="juan.perez@organizacion.com">
+                            </div>
+                            <div>
+                                <label class="label">Teléfono *</label>
+                                <input type="tel" required class="input" placeholder="+56 9 1234 5678">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="label">Organización *</label>
+                            <input type="text" required class="input" placeholder="Red de Salud / Hospital / Clínica / Aseguradora">
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="label">Tipo de Organización *</label>
+                                <select required class="input">
+                                    <option value="">Seleccionar...</option>
+                                    <option value="public">Sector Público (Red/Hospital/APS)</option>
+                                    <option value="private">Sector Privado (Clínica/Aseguradora)</option>
+                                    <option value="healthtech">Empresa / Startup Healthtech</option>
+                                    <option value="org">Organismo / Fundación</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="label">Línea de Interés *</label>
+                                <select required class="input">
+                                    <option value="">Seleccionar...</option>
+                                    <option value="pmo">PMO Salud y Gestión de Proyectos</option>
+                                    <option value="public-health">Salud Pública y Políticas Sanitarias</option>
+                                    <option value="tech">Innovación y Tecnologías en Salud</option>
+                                    <option value="clinical">Servicios Clínicos y Formación</option>
+                                    <option value="all">Solución Integral</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="label">Desafíos Principales (Opcional)</label>
+                            <textarea class="input" rows="4" placeholder="Describa los principales desafíos que enfrenta su organización de salud..."></textarea>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <input type="checkbox" required class="mt-1 w-5 h-5 text-accent border-border rounded focus:ring-accent">
+                            <label class="text-sm text-text-secondary">
+                                Acepto recibir comunicaciones sobre innovación y gestión en salud y entiendo que mis datos serán procesados de acuerdo con la 
+                                <a href="javascript:void(0)" class="text-primary hover:text-primary-600 font-medium">política de privacidad</a>.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-accent btn-lg w-full">
+                            Confirmar Consulta
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </button>
+                    </form>
+                    
+                    <div class="mt-6 pt-6 border-t border-border text-center">
+                        <p class="text-sm text-text-secondary">
+                            ¿Prefiere hablar primero? Contáctenos directamente:
+                            <a href="mailto:info@globaldentalhealth.com" class="text-primary hover:text-primary-600 font-semibold ml-2">info@globaldentalhealth.com</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="container-custom">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="white"/>
+                            <path d="M20 10C14.477 10 10 14.477 10 20C10 25.523 14.477 30 20 30C25.523 30 30 25.523 30 20C30 14.477 25.523 10 20 10ZM20 12C24.418 12 28 15.582 28 20C28 24.418 24.418 28 20 28C15.582 28 12 24.418 12 20C12 15.582 15.582 12 20 12Z" fill="#1B365D"/>
+                            <circle cx="20" cy="20" r="4" fill="#00A651"/>
+                        </svg>
+                        <div>
+                            <div class="text-lg font-bold">Global Dental Health</div>
+                            <div class="text-xs opacity-75">Innovación · Gestión · Salud</div>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-75 mb-4">
+                        Compañía de innovación, gestión y servicios en salud. Integramos consultoría estratégica, ejecución operativa y tecnologías avanzadas para transformar el ecosistema sanitario.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h5 class="font-semibold mb-4">Líneas de Negocio</h5>
+                    <ul class="space-y-2 text-sm opacity-75">
+                        <li><a href="#lineas" class="hover:opacity-100 transition-opacity">PMO Salud</a></li>
+                        <li><a href="#lineas" class="hover:opacity-100 transition-opacity">Salud Pública y Políticas</a></li>
+                        <li><a href="#lineas" class="hover:opacity-100 transition-opacity">Innovación y Tecnología</a></li>
+                        <li><a href="#lineas" class="hover:opacity-100 transition-opacity">Servicios Clínicos y Formación</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company -->
+                <div>
+                    <h5 class="font-semibold mb-4">Empresa</h5>
+                    <ul class="space-y-2 text-sm opacity-75">
+                        <li><a href="#quienes" class="hover:opacity-100 transition-opacity">Quiénes Somos</a></li>
+                        <li><a href="#equipo" class="hover:opacity-100 transition-opacity">Liderazgo Ejecutivo</a></li>
+                        <li><a href="#propuesta" class="hover:opacity-100 transition-opacity">Propuesta de Valor</a></li>
+                        <li><a href="#clientes" class="hover:opacity-100 transition-opacity">Clientes y Segmentos</a></li>
+                        <li><a href="javascript:void(0)" class="hover:opacity-100 transition-opacity">Carreras</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h5 class="font-semibold mb-4">Contacto</h5>
+                    <ul class="space-y-3 text-sm opacity-75">
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <a href="mailto:info@globaldentalhealth.com" class="hover:opacity-100 transition-opacity">info@globaldentalhealth.com</a>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                            </svg>
+                            <span>Operación Internacional</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-white/10">
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                    <p class="text-sm opacity-75">
+                        © 2025 Global Dental Health. Todos los derechos reservados.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm opacity-75">
+                        <a href="javascript:void(0)" class="hover:opacity-100 transition-opacity">Política de Privacidad</a>
+                        <a href="javascript:void(0)" class="hover:opacity-100 transition-opacity">Términos de Servicio</a>
+                        <a href="javascript:void(0)" class="hover:opacity-100 transition-opacity">Cumplimiento GDPR</a>
+                        <a href="javascript:void(0)" class="hover:opacity-100 transition-opacity">Seguridad de Datos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA (appears after scroll) -->
+    <div id="sticky-cta" class="fixed bottom-6 right-6 z-50 hidden animate-slide-up">
+        <button onclick="scrollToConsultation()" class="btn-accent shadow-2xl group">
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+            Agendar Consulta
+            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Exit Intent Modal -->
+    <div id="exit-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl p-8 max-w-lg mx-4 shadow-2xl animate-slide-up">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-10 h-10 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-text-primary mb-4">¡Espere! Antes de Irse...</h3>
+                <p class="text-lg text-text-secondary mb-6">
+                    Descargue nuestro whitepaper: "Guía Ejecutiva para la Transformación Basada en Datos del Ecosistema Sanitario"
+                </p>
+                <form class="space-y-4">
+                    <input type="email" class="input" placeholder="Su email corporativo" required>
+                    <button type="submit" class="btn-accent w-full">
+                        Descargar Whitepaper Gratuito
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </button>
+                </form>
+                <button onclick="closeExitModal()" class="text-sm text-text-secondary hover:text-text-primary mt-4">
+                    No gracias, continuar navegando
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll Function
+        function scrollToConsultation() {
+            document.getElementById('consulta').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.metric-value[data-target]');
+            counters.forEach(counter => {
+                const target = parseFloat(counter.getAttribute('data-target'));
+                const duration = 1500;
+                const increment = target / (duration / 16);
+                let current = 0;
+                
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target % 1 === 0 ? target : target.toFixed(1);
+                    }
+                };
+                
+                updateCounter();
+            });
+        }
+
+        // Trigger counter animation on page load
+        window.addEventListener('load', animateCounters);
+
+        // Download ROI Report
+        function downloadROIReport() {
+            alert('Descargando informe de impacto... Se enviará un email con el documento detallado.');
+        }
+
+        // Expand Benefit
+        function expandBenefit(id) {
+            scrollToConsultation();
+        }
+
+        // Show Team Modal
+        function showTeamModal(id) {
+            scrollToConsultation();
+        }
+
+        // FAQ Toggle
+        function toggleFAQ(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Search FAQ
+        function searchFAQ() {
+            const searchTerm = document.getElementById('faq-search').value.toLowerCase();
+            console.log('Searching FAQ for:', searchTerm);
+        }
+
+        // Sticky CTA
+        window.addEventListener('scroll', function() {
+            const stickyCTA = document.getElementById('sticky-cta');
+            if (window.scrollY > window.innerHeight * 0.6) {
+                stickyCTA.classList.remove('hidden');
+            } else {
+                stickyCTA.classList.add('hidden');
+            }
+        });
+
+        // Exit Intent Modal
+        let exitModalShown = false;
+        document.addEventListener('mouseleave', function(e) {
+            if (e.clientY < 0 && !exitModalShown) {
+                document.getElementById('exit-modal').classList.remove('hidden');
+                document.getElementById('exit-modal').classList.add('flex');
+                exitModalShown = true;
+            }
+        });
+
+        function closeExitModal() {
+            document.getElementById('exit-modal').classList.add('hidden');
+            document.getElementById('exit-modal').classList.remove('flex');
+        }
+
+        // Form Submission
+        document.getElementById('consultation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias! Su consulta ha sido agendada. Recibirá un email de confirmación con los detalles y materiales de preparación.');
+        });
+    </script>
+</body>
+</html>

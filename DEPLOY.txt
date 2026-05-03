@@ -1,0 +1,6 @@
+Sitio web estático listo para usar.
+
+Opciones:
+1) Abrir index.html directamente en un navegador.
+2) Publicar la carpeta completa en Netlify, Vercel (static), GitHub Pages o cualquier hosting estático.
+3) Si quieres recompilar CSS: npm install && npm run dev

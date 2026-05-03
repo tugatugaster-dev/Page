@@ -1,0 +1,305 @@
+/* Global Dental Health - Healthcare Authority Design System */
+/* Generated: 2025-12-06 */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors - Healthcare Authority Blue */
+    --color-primary: #1B365D; /* Deep navy - Healthcare authority */
+    --color-primary-50: #EFF3F8;
+    --color-primary-100: #D9E4F0;
+    --color-primary-200: #B3C9E1;
+    --color-primary-300: #8DAED2;
+    --color-primary-400: #6793C3;
+    --color-primary-500: #4178B4;
+    --color-primary-600: #2E5984; /* Supporting hierarchy */
+    --color-primary-700: #1B365D; /* Primary brand color */
+    --color-primary-800: #152A4A;
+    --color-primary-900: #0F1E37;
+
+    /* Accent Colors - Healthcare Green */
+    --color-accent: #00A651; /* Healthcare green - Success/ROI */
+    --color-accent-50: #E6F7EF;
+    --color-accent-100: #CCEFDF;
+    --color-accent-200: #99DFBF;
+    --color-accent-300: #66CF9F;
+    --color-accent-400: #33BF7F;
+    --color-accent-500: #00A651; /* Primary accent */
+    --color-accent-600: #008541;
+    --color-accent-700: #006431;
+    --color-accent-800: #004321;
+    --color-accent-900: #002110;
+
+    /* Neutral Colors - Executive Canvas */
+    --color-background: #FFFFFF; /* Clean executive canvas */
+    --color-surface: #F8FAFC; /* Subtle section separation */
+    --color-border: #E2E8F0; /* Form fields and card separation */
+    
+    /* Text Colors - Maximum Contrast */
+    --color-text-primary: #1A202C; /* Maximum scanning contrast */
+    --color-text-secondary: #4A5568; /* Supporting without distraction */
+    --color-text-tertiary: #718096;
+
+    /* Semantic Colors */
+    --color-success: #00A651; /* ROI highlights - green-600 */
+    --color-warning: #F59E0B; /* Limited availability - amber-500 */
+    --color-error: #E53E3E; /* Form validation - red-600 */
+    --color-info: #2E5984; /* Information states - blue-700 */
+
+    /* Shadows - CTA Elevation */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+    /* Transitions - Conversion-focused */
+    --transition-fast: 150ms ease-in-out;
+    --transition-base: 250ms ease-in-out;
+    --transition-slow: 350ms ease-in-out;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-text-primary font-sans antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold text-text-primary;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold leading-tight;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold leading-tight;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl font-semibold leading-snug;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl font-semibold leading-snug;
+  }
+
+  h5 {
+    @apply text-lg md:text-xl font-semibold leading-normal;
+  }
+
+  h6 {
+    @apply text-base md:text-lg font-semibold leading-normal;
+  }
+
+  p {
+    @apply text-base leading-relaxed text-text-secondary;
+  }
+
+  a {
+    @apply text-primary hover:text-primary-600 transition-colors duration-250;
+  }
+}
+
+@layer components {
+  /* CTA Button Styles - Action-triggering weight */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-primary hover:bg-primary-800 rounded-lg shadow-md hover:shadow-lg transition-all duration-250 focus:outline-none focus:ring-4 focus:ring-primary-300;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-primary bg-white border-2 border-primary hover:bg-primary-50 rounded-lg transition-all duration-250 focus:outline-none focus:ring-4 focus:ring-primary-300;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-accent hover:bg-accent-700 rounded-lg shadow-md hover:shadow-lg transition-all duration-250 focus:outline-none focus:ring-4 focus:ring-accent-300;
+  }
+
+  .btn-lg {
+    @apply px-10 py-5 text-lg;
+  }
+
+  .btn-sm {
+    @apply px-6 py-3 text-sm;
+  }
+
+  /* Card Styles - Dashboard depth */
+  .card {
+    @apply bg-white rounded-lg border border-border shadow-md p-6 transition-shadow duration-250 hover:shadow-lg;
+  }
+
+  .card-surface {
+    @apply bg-surface rounded-lg border border-border p-6;
+  }
+
+  /* Form Input Styles */
+  .input {
+    @apply w-full px-4 py-3 text-base text-text-primary bg-white border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-250;
+  }
+
+  .input-error {
+    @apply border-error focus:ring-error;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-text-primary mb-2;
+  }
+
+  /* Metric Display Styles */
+  .metric-card {
+    @apply bg-white rounded-lg border border-border p-6 shadow-md;
+  }
+
+  .metric-value {
+    @apply text-4xl md:text-5xl font-bold text-primary;
+  }
+
+  .metric-label {
+    @apply text-sm font-medium text-text-secondary uppercase tracking-wide;
+  }
+
+  .metric-success {
+    @apply text-accent;
+  }
+
+  /* Section Styles */
+  .section {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .section-surface {
+    @apply bg-surface;
+  }
+
+  /* Container Styles */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Badge Styles */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 text-sm font-medium rounded-full;
+  }
+
+  .badge-success {
+    @apply bg-accent-100 text-accent-800;
+  }
+
+  .badge-warning {
+    @apply bg-warning text-white;
+  }
+
+  .badge-primary {
+    @apply bg-primary-100 text-primary-800;
+  }
+
+  /* Testimonial Styles */
+  .testimonial {
+    @apply bg-white rounded-lg border border-border p-8 shadow-md;
+  }
+
+  .testimonial-text {
+    @apply text-lg text-text-secondary italic leading-relaxed;
+  }
+
+  .testimonial-author {
+    @apply text-base font-semibold text-text-primary;
+  }
+
+  .testimonial-role {
+    @apply text-sm font-medium text-text-secondary;
+  }
+
+  /* Logo Grid Styles */
+  .logo-grid {
+    @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 items-center justify-items-center;
+  }
+
+  .logo-item {
+    @apply grayscale hover:grayscale-0 opacity-60 hover:opacity-100 transition-all duration-250;
+  }
+
+  /* Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+
+  .animate-counter {
+    animation: countUp 1.5s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes countUp {
+    from {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+@layer utilities {
+  /* Text Utilities */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Gradient Utilities */
+  .gradient-primary {
+    background: linear-gradient(135deg, var(--color-primary-700) 0%, var(--color-primary-600) 100%);
+  }
+
+  .gradient-accent {
+    background: linear-gradient(135deg, var(--color-accent-600) 0%, var(--color-accent-500) 100%);
+  }
+
+  /* Focus Utilities */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-4 focus:ring-primary-300;
+  }
+
+  /* Hover Utilities */
+  .hover-lift {
+    @apply transition-transform duration-250 hover:-translate-y-1;
+  }
+
+  /* Scroll Behavior */
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+}
